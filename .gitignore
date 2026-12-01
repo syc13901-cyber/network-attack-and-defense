@@ -1,0 +1,67 @@
+# Virtual machines and disk images
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.vmem
+*.vmsn
+*.vmsd
+*.vmxf
+*.nvram
+*.iso
+*.ova
+*.ovf
+*.vmx
+*.lck/
+*.scoreboard
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# C / assembly build artifacts
+*.o
+*.obj
+*.out
+*.exe
+badfile
+stack
+stack-L1
+stack-L2
+stack-L3
+stack-L4
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Archives that are not part of the lab deliverables
+*.7z
+*.rar
+
+# Local experiment leftovers
+lab10_vms/
+SEED-Ubuntu20.04/
+ubuntu/
+burp-edge-profile/
+_build/

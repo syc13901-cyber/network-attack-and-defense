@@ -111,6 +111,8 @@ shell
 - `sysinfo` 显示靶机为 Windows 7 SP1 x64，`getuid` 显示 `NT AUTHORITY\SYSTEM`；
 - `hashdump` 可导出本地账户哈希，`screenshot` 可截取靶机桌面，`shell` 可进入 `cmd`。
 
+> 公开仓库中的 `msf_config.txt` 已将 LM/NT 哈希值替换为 `<LM-hash>:<NT-hash>` 占位符，避免凭据信息被直接复制传播；靶机为一次性实验虚拟机，相关账户使用空口令。
+
 ## 关键文件
 
 | 文件 | 说明 |

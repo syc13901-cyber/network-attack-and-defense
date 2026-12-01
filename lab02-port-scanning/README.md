@@ -56,6 +56,8 @@ python -m http.server 8000
 | [`code/02-F.py`](code/02-F.py) | TCP FIN 扫描；学生补全 `build_fin_packet()` 的标志位 |
 | [`docs/assignment.md`](docs/assignment.md) | 课程作业题目与验收要点 |
 
+> 说明：实验报告中对 Xmas 扫描（`03-X.py`）与 NULL 扫描（`04-N.py`）有原理分析和 Nmap 对照，但这两个脚本没有随课程代码包提交，仓库中只保留实际提交的 `01-S.py` 与 `02-F.py`。
+
 运行示例：
 
 ```bash

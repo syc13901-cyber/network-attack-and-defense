@@ -2,7 +2,7 @@
 
 课程 **网络攻防技术（314006040）** 的实验代码与实验说明整理。
 
-本仓库按课程实验完成顺序收录了 11 个实验，内容覆盖信息收集、端口扫描、密码学攻击、Web 注入、XSS、文件上传与 WebShell、缓冲区溢出、Shellcode 编写、SMB 远程代码执行、竞态条件提权和 TCP/IP 协议攻击。每个实验目录下都有独立的 `README.md`，说明实验目标、环境、步骤、关键代码与结果。
+本仓库按课程实验完成顺序收录了 12 个实验，内容覆盖信息收集、端口扫描、密码学攻击、Web 注入、XSS、文件上传与 WebShell、缓冲区溢出、Shellcode 编写、SMB 远程代码执行、竞态条件提权、TCP/IP 协议攻击和 DNS 欺骗。每个实验目录下都有独立的 `README.md`，说明实验目标、环境、步骤、关键代码与结果。
 
 > **安全声明**：本仓库中的攻击代码、Payload 与操作步骤仅用于课程学习、防御研究和授权测试。所有攻击实验均在本人搭建的**隔离虚拟机或本地隔离靶场**中完成，未对任何未授权的第三方系统、网站或网络发起扫描、攻击或数据获取。请勿将相关技术用于违法用途。
 
@@ -23,6 +23,7 @@
 | 10 | 永恒之蓝 | SMB 远程代码执行 | MS17-010、Nmap NSE、Metasploit、Meterpreter | Kali VM + Windows 7 VM | [`lab10-eternalblue`](lab10-eternalblue/) |
 | 11 | 竞态条件 | TOCTOU 提权 | `access()`/`fopen()` 时间窗口、符号链接、`renameat2`、`protected_symlinks` | SEED Ubuntu 20.04 VM | [`lab11-race-condition`](lab11-race-condition/) |
 | 12 | TCP/IP 攻击 | 协议攻击 | SYN 泛洪、SYN cookie、TCP RST、会话劫持、反向 Shell | SEED Ubuntu 20.04 VM + Docker | [`lab12-tcp-ip-attacks`](lab12-tcp-ip-attacks/) |
+| 13 | DNS 欺骗 | DNS 缓存投毒/伪造应答 | 本地 DNS 欺骗、Kaminsky 攻击、referral 应答、Bailiwick、Scapy/raw socket | SEED Ubuntu 20.04 VM + Docker | [`lab13-dns-spoofing`](lab13-dns-spoofing/) |
 
 > 课程实验编号中 **lab09 没有留下提交物**，因此仓库中不包含该编号；其余编号与课程实验序号一致。
 

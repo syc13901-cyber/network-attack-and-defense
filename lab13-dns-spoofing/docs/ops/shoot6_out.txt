@@ -1,0 +1,11 @@
+05_task3 done 07:48:34
+06_task4 done 07:49:17
+07_task5 done 07:49:59
+total 1188
+-rw-r--r-- 1 seed seed 138735 Dec  7 07:43 01_env.png
+-rw-r--r-- 1 seed seed 188834 Dec  7 07:44 02_baseline.png
+-rw-r--r-- 1 seed seed 155808 Dec  7 07:44 03_task1.png
+-rw-r--r-- 1 seed seed 157524 Dec  7 07:45 04_task2.png
+-rw-r--r-- 1 seed seed 212902 Dec  7 07:48 05_task3.png
+-rw-r--r-- 1 seed seed 171976 Dec  7 07:49 06_task4.png
+-rw-r--r-- 1 seed seed 177709 Dec  7 07:49 07_task5.png

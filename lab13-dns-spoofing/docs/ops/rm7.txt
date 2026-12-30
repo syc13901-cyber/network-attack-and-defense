@@ -1,0 +1,18 @@
+IFACE   = "br-b764eb10e38c"   # 10.9.0.0/24 网桥接口名（用 ip -br addr 查）
+sniff(iface=IFACE,
+hera.ns.cloudflare.com.
+elliott.ns.cloudflare.com.
+--- ????????
+--- ??? www
+104.20.23.154
+172.66.147.243
+--- attacker ??
+0
+--- ???? example.com ??
+84:example.com.		691193	NS	hera.ns.cloudflare.com.
+88:					20261208140121 20261206120121 34505 example.com.
+103:qwert.example.com.	606596	\-A	;-$NXRRSET
+104:; qwert.example.com. RRSIG NSEC ...
+105:; qwert.example.com. NSEC \000.qwert.example.com. RRSIG NSEC TYPE128
+106:; example.com. SOA elliott.ns.cloudflare.com. dns.cloudflare.com. 2421050422 10000 2400 604800 1800
+=== DONE

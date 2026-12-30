@@ -1,0 +1,44 @@
+=== A. nmcli networking（全局开关）
+disabled
+=== B. nmcli general status
+STATE         CONNECTIVITY  WIFI-HW  WIFI     WWAN-HW  WWAN    
+disconnected  unknown       enabled  enabled  enabled  enabled 
+=== C. NetworkManager.state
+[main]
+NetworkingEnabled=false
+WirelessEnabled=true
+WWANEnabled=true
+=== D. 现有连接配置
+
+=== E. 设备状态
+DEVICE   TYPE      STATE      CONNECTION 
+docker0  bridge    unmanaged  --         
+ens33    ethernet  unmanaged  --         
+lo       loopback  unmanaged  --         
+=== F. 尝试把全局网络打开
+--- 打开后的 device status
+DEVICE   TYPE      STATE      CONNECTION         
+ens33    ethernet  connected  Wired connection 1 
+docker0  bridge    unmanaged  --                 
+lo       loopback  unmanaged  --                 
+--- 打开后的地址
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             192.168.141.132/24 fe80::2ef8:729e:24b7:31be/64 
+docker0          DOWN           
+--- 打开后的路由
+default via 192.168.141.2 dev ens33 proto dhcp metric 100 
+169.254.0.0/16 dev ens33 scope link metric 1000 
+192.168.141.0/24 dev ens33 proto kernel scope link src 192.168.141.132 metric 100 
+=== G. 如果没有自动连接，创建一个 DHCP 配置
+--- 最终地址
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             192.168.141.132/24 fe80::2ef8:729e:24b7:31be/64 
+docker0          DOWN           
+--- 最终路由
+default via 192.168.141.2 dev ens33 proto dhcp metric 100 
+169.254.0.0/16 dev ens33 scope link metric 1000 
+192.168.141.0/24 dev ens33 proto kernel scope link src 192.168.141.132 metric 100 
+=== H. 重启后能否自动生效（看连接是否 autoconnect）
+NAME                UUID                                  TYPE      DEVICE  AUTOCONNECT 
+Wired connection 1  7b82be57-61c0-35ae-8a09-d66603be174e  ethernet  ens33   yes         
+=== DONE

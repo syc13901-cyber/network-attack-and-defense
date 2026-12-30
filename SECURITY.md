@@ -36,12 +36,19 @@ personal data, or information about systems you do not own.
 
 ## Sensitive data
 
+The repository archives the author's own lab reports and report screenshots in
+`homework/`, `lab11-race-condition/report-work/`, `lab12_work/`, and
+`lab13-dns-spoofing/docs/`. These are coursework deliverables performed in the
+isolated labs described above; the original filenames retain the author's name
+and student ID.
+
 The repository intentionally excludes:
 
-- experiment reports and report-rendered images;
 - virtual machine disk images and ISO files;
 - browser profiles, cookies, and credentials;
-- textbook PDFs and other copyrighted books.
+- textbook PDFs, course PPT files, and other copyrighted teaching materials;
+- the unrelated installer and third-party dependency copies found in the
+  workspace.
 
 Lab-local IP addresses (such as `10.9.0.x` and `192.168.141.x`) and lab
 credentials (such as SEED's default `seed/dees`) are retained only because they

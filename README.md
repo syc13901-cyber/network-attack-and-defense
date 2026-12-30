@@ -1,6 +1,6 @@
 # Network Attack and Defense (网络攻防)
 
-课程 **网络攻防技术（314006040）** 的实验代码与实验说明整理。
+课程 **网络攻防技术（314006040）** 的实验代码、实验报告、复习资料与相关构建脚本归档。
 
 本仓库按课程实验完成顺序收录了 12 个实验，内容覆盖信息收集、端口扫描、密码学攻击、Web 注入、XSS、文件上传与 WebShell、缓冲区溢出、Shellcode 编写、SMB 远程代码执行、竞态条件提权、TCP/IP 协议攻击和 DNS 欺骗。每个实验目录下都有独立的 `README.md`，说明实验目标、环境、步骤、关键代码与结果。
 
@@ -42,6 +42,14 @@ network-attack-and-defense/
 ├── docs/
 │   ├── README.md             # 官方实验手册索引与来源
 │   └── environment.md        # 通用虚拟机/靶场环境说明
+├── homework/                 # 已提交的实验报告（PDF/DOCX）与代码压缩包
+├── 实验报告提取/              # 报告 Markdown / 纯文本提取稿
+├── 期末复习/                  # 期末复习笔记（8 篇）
+├── 90+备考/                   # 90+ 备考计划、原题库与自测清单
+├── lab12_work/                # lab12 报告生成脚本、排版素材与截图
+├── study-site-build/          # 复习网站生成/QA 脚本与项目笔记
+├── 课程PPT/
+│   └── PPT与考试重点对应表.md  # 本人整理的课程 PPT 与考点对应表
 ├── lab01-subdomain-collection/
 │   ├── README.md
 │   └── docs/assignment.md
@@ -50,10 +58,19 @@ network-attack-and-defense/
 │   ├── code/                 # Scapy 扫描脚本
 │   └── docs/assignment.md
 ├── ...
-└── lab12-tcp-ip-attacks/
+├── lab11-race-condition/
+│   ├── README.md
+│   ├── code/                 # 攻击与修复代码
+│   ├── docs/                 # 官方手册、课程要求、逐步指南
+│   └── report-work/          # 报告构建脚本、排版页面与插图
+├── lab12-tcp-ip-attacks/
+│   ├── README.md
+│   ├── code/                 # Scapy 攻击脚本
+│   └── docs/                 # 官方手册、课程要求、环境包、逐步指南、报告截图
+└── lab13-dns-spoofing/
     ├── README.md
-    ├── code/                 # Scapy 攻击脚本
-    └── docs/                 # 官方手册、课程要求、环境包、逐步指南
+    ├── code/                 # DNS 欺骗攻击脚本
+    └── docs/                 # 操作手册、报告截图与实验过程记录
 ```
 
 每个实验目录的通用约定：
@@ -61,6 +78,7 @@ network-attack-and-defense/
 - `README.md`：实验说明（目标、环境、步骤、结果、防御思考）。
 - `code/`：本人编写或补全的代码；官方提供的环境包放在 `docs/` 或 `docs/setup/`。
 - `docs/`：课程下发的实验要求、SEED 官方实验手册、逐步操作指南等参考资料。
+- `report-work/`、`lab12_work/`：本人撰写报告时使用的生成脚本、排版素材与截图，保留用于复现报告排版。
 
 ---
 
@@ -79,13 +97,22 @@ network-attack-and-defense/
 
 ## 关于实验报告
 
-按提交要求，本仓库**不包含实验报告**（`labXX_doc_*.pdf/.docx`）。仓库只保留：
+本仓库已归档本人提交的实验报告与代码压缩包，位于 [`homework/`](homework/)：
 
-1. 本人编写的实验代码；
-2. 课程下发的官方实验要求与 SEED 实验手册；
-3. 为每个实验重新撰写的 `README.md`。
+- 原始报告文件（`labXX_doc_*.pdf/.docx`）与提交用代码压缩包（`labXX_code_*.zip`）；
+- [`实验报告提取/`](实验报告提取/)：报告的 Markdown 与纯文本提取稿，便于全文检索；
+- [`lab11-race-condition/report-work/`](lab11-race-condition/report-work/)、[`lab12_work/`](lab12_work/)：报告生成脚本、排版素材与过程截图；
+- [`lab13-dns-spoofing/docs/`](lab13-dns-spoofing/docs/)：lab13 的逐步操作手册、报告截图与实验过程记录。
 
-实验过程中的截图、报告排版文件与虚拟机磁盘镜像未纳入版本控制。
+报告与截图保留原始提交形式，文件名含姓名与学号；实验均在本人搭建的隔离环境中完成。报告内容仅用于个人课程学习与归档，其中引用的第三方资料版权仍归原作者所有。
+
+### 学习资料与复习网站
+
+- [`期末复习/`](期末复习/)：期末复习总纲、按章笔记、计算与代码阅读专项、模拟卷等；
+- [`90+备考/`](90+备考/)：20 天冲刺日程、实验报告原题库、盲区补强与自测清单；
+- [`课程PPT/PPT与考试重点对应表.md`](课程PPT/PPT与考试重点对应表.md)：课程 PPT 与考试重点的对应关系（PPT 原件因版权原因不收录）；
+- [`study-site-build/`](study-site-build/)：期末复习网站的生成与 QA 脚本、站点部署笔记；
+- 复习网站独立部署于 [`wlgfjs-review-2026-m7igcb`](https://github.com/syc13901-cyber/wlgfjs-review-2026-m7igcb)，在线地址为 <https://syc13901-cyber.github.io/wlgfjs-review-2026-m7igcb/>。
 
 ### 未纳入版本控制的其它文件
 
@@ -93,13 +120,16 @@ network-attack-and-defense/
 
 | 文件/目录 | 原因 |
 |-----------|------|
-| `homework/labXX_doc_*`、`labXX_doc_*` | 实验报告，按要求不提交 |
-| `实验-TCP攻击实验/pic/` | 报告用截图，属于报告素材 |
 | `SEED-Ubuntu20.04/`、`ubuntu/`、`ubuntu.zip` | 虚拟机磁盘与配置，体积过大且含本机环境信息 |
 | `网络攻防技术-第2版.pdf`、`黑客攻防技术宝典*.pdf` | 正式出版的教材，版权限制 |
+| `课程PPT/` 中的 PPT、PDF 与文字稿 | 课程讲义等教程资料，版权归原作者；仅收录本人整理的考点对应表 |
+| `实验13-DNS欺骗实验/` 中的官方 DNS 手册、环境包与实验要求 | 教程/官方实验要求；本人代码已收录于 `lab13-dns-spoofing/code/` |
+| 根目录 `TCP_Attacks.pdf`、`Labsetup.zip`、`实验12-TCP攻击实验.rar`、`实验13-DNS欺骗实验.zip` | 官方手册/环境包，且已收录于对应实验的 `docs/` |
+| `实验-TCP攻击实验/实验指导.md` | 已作为 `lab12-tcp-ip-attacks/docs/walkthrough.md` 收录 |
 | `i4Tools_*_Setup_x64.exe` | 与课程无关的安装包 |
 | `burp-edge-profile/` | 浏览器配置与缓存，可能含 Cookie/历史记录 |
-| `_build/` | 本地整理仓库时的临时解压/转换目录 |
+| `_build/` 中的 `extracted/`（`lab11_work` 已单独归档）、`code/`、`pylib/`、`chrome_site_test5-2/`、`__pycache__/` | 临时解压、重复副本、第三方依赖与站点测试副本；本人脚本已归档到 `study-site-build/` |
+| `study-site/`、`复习网站/` | 已在独立仓库 `wlgfjs-review-2026-m7igcb` 同步，不重复占用本仓库空间 |
 
 
 ---

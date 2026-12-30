@@ -1,0 +1,10 @@
+bind: Pulling from handsonsecurity/seed-server
+da7391352a9b: Already exists
+14428a6d4bcd: Already exists
+2c2d948710f2: Already exists
+2c821fdd764b: Pulling fs layer
+2c821fdd764b: Download complete
+2c821fdd764b: Pull complete
+Digest: sha256:e41ad35fe34590ad6c9ca63a1eab3b7e66796c326a4b2192de34fa30a15fe643
+Status: Downloaded newer image for handsonsecurity/seed-server:bind
+docker.io/handsonsecurity/seed-server:bind

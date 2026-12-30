@@ -1,0 +1,27 @@
+=== 清空 BIND 缓存
+=== 用户容器重新解析
+
+; <<>> DiG 9.16.1-Ubuntu <<>> www.example.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41491
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+; COOKIE: 21540b3b0d0706ea010000006b1698ea8c85a1cd905e6f02 (good)
+;; QUESTION SECTION:
+;www.example.com.		IN	A
+
+;; ANSWER SECTION:
+www.example.com.	300	IN	A	104.20.23.154
+www.example.com.	300	IN	A	172.66.147.243
+
+;; Query time: 1172 msec
+;; SERVER: 10.9.0.53#53(10.9.0.53)
+;; WHEN: Mon Dec 07 11:30:50 UTC 2026
+;; MSG SIZE  rcvd: 104
+
+=== 缓存内容
+97:www.example.com.	605100	A	104.20.23.154
+=== DONE

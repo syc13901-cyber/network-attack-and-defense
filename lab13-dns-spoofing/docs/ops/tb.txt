@@ -1,0 +1,26 @@
+=== 1. BIND 日志尾部
+tail: cannot open '/var/log/syslog' for reading: No such file or directory
+=== 2. BIND 的配置里有没有 forwarders
+/etc/bind/named.conf:14:    type forward;
+/etc/bind/named.conf:15:    forwarders { 
+/etc/bind/named.conf.options:9:	// nameservers, you probably want to use them as forwarders.  
+/etc/bind/named.conf.options:13:	// forwarders {
+=== 3. 缓存里有什么
+=== 4. 抓包：BIND 出站查询
+198.18.1.79
+reading from file /tmp/cap.pcap, link-type EN10MB (Ethernet)
+11:29:58.156978 IP 10.9.0.5.51082 > 10.9.0.53.53: 50889+ [1au] A? www.example.com. (56)
+11:29:58.163270 IP 10.9.0.53.33333 > 199.7.83.42.53: 7400% [1au] A? _.com. (46)
+11:29:58.163417 IP 10.9.0.53.33333 > 192.112.36.4.53: 51087 [1au] NS? . (40)
+11:29:58.168405 IP 199.7.83.42.53 > 10.9.0.53.33333: 7400-| 0/0/1 (62)
+11:29:58.184376 IP 10.9.0.53.33333 > 192.35.51.30.53: 46521% [1au] A? _.example.com. (54)
+11:29:58.198646 IP 192.112.36.4.53 > 10.9.0.53.33333: 51087*-| 0/0/1 (56)
+11:29:58.454706 IP 192.35.51.30.53 > 10.9.0.53.33333: 46521- 0/4/13 (508)
+11:29:58.456526 IP 10.9.0.53.33333 > 173.245.58.162.53: 57767% [1au] A? www.example.com. (56)
+11:29:58.458536 IP 173.245.58.162.53 > 10.9.0.53.33333: 57767* 1/0/1 A 198.18.1.79 (72)
+11:29:58.467983 IP 10.9.0.53.53 > 10.9.0.5.51082: 50889 1/0/1 A 198.18.1.79 (88)
+=== 5. 再查一次缓存
+97:www.example.com.	604798	A	198.18.1.79
+98-; glue
+99-a.gtld-servers.net.	777597	A	192.5.6.30
+=== DONE

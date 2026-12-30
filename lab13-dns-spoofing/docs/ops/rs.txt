@@ -1,0 +1,14 @@
+user-10.9.0.5  Up 8 seconds
+seed-attacker  Up 11 seconds
+attacker-ns-10.9.0.153  Up 8 seconds
+seed-router  Up 8 seconds
+local-dns-server-10.9.0.53  Up 8 seconds
+=== ??
+172.66.147.243
+104.20.23.154
+10.9.0.153
+1.2.3.5
+=== Task2 ??
+1.2.3.4
+1
+=== DONE

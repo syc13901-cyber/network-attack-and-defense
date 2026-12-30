@@ -5,8 +5,9 @@ materials. The licenses are applied as follows.
 
 ## 1. Original code and documentation
 
-Unless otherwise stated, the code, README files, and other original material
-in this repository are licensed under the MIT License. See `LICENSE`.
+Unless otherwise stated, the code, README files, experiment reports, study
+notes, report-extraction output, report build scripts, and other original
+material in this repository are licensed under the MIT License. See `LICENSE`.
 
 Copyright (c) 2026 Chen Siyan.
 
@@ -41,3 +42,12 @@ material and must not be redistributed commercially.
 `Labsetup.zip` and `Labsetup-arm.zip` are the official lab environment packages
 provided with the SEED Labs. Their contents retain their original copyright and
 license terms.
+
+## 5. Lab reports, screenshots, and study notes
+
+The author's own reports, report extraction output, screenshots, and study
+notes are original coursework material. They may contain screenshots of SEED
+Labs environments, course slides, or course handouts; those third-party
+elements remain the property of their respective authors and are included only
+for personal, non-commercial study. The MIT License stated above does not
+extend to such third-party elements.

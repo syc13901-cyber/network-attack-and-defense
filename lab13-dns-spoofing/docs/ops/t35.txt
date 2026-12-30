@@ -1,0 +1,21 @@
+=== Task3：投毒 example.com 的 NS
+--- 用户触发
+1.2.3.4
+--- 域内其它名字
+1.2.3.6
+1.2.3.6
+--- 缓存里的 NS
+89:example.com.		777600	NS	ns.attacker32.com.
+101:ftp.example.com.	864000	A	1.2.3.6
+103:mail.example.com.	864000	A	1.2.3.6
+105:www.example.com.	864000	A	1.2.3.4
+
+=== Task5：Additional 段哪些被缓存
+1.2.3.5
+--- ns.attacker32.com（应被缓存）
+85:			777598	NS	ns.attacker32.com.
+--- ns.example.net（应无）
+0
+--- facebook（应无）
+0
+=== DONE

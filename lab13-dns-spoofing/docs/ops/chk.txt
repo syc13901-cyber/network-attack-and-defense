@@ -1,0 +1,5 @@
+-rwxrw-rw- 1 seed seed 202 Dec  7 06:26 /tmp/build_local.sh
+-rw-r--r-- 1 seed seed   0 Dec  7 06:26 /tmp/build.log
+---
+---
+3355 bash -c ls -l /tmp/build.log /tmp/build_local.sh; echo ---; cat /tmp/build.log; echo ---; pgrep -af docker-compose

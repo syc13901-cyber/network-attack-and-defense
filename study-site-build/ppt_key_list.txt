@@ -1,0 +1,44 @@
+p01 绪论与网络攻击模型 | 第1章 | 01-绪论与法律基础
+   32:五步法：情报收集 → 扫描探测 → 获得权限 → 维持访问 → 痕迹清除 / 38:Cyber Kill Chain：侦察→武器化→投递→利用→安装→C2→目标达成 / 40:MITRE ATT&CK：战术（目标）+ 技术（方法） / 50:社会工程学：操纵人的心理 / 53:大规模钓鱼 / 鱼叉式钓鱼 / 63:社工防御：人员培训与流程
+
+p02 开源信息被动收集（OSINT） | 第2章 | 02-开源信息被动收集
+   8:OSINT：从公开合法来源收集情报 / 17:Google Hacking 基础语法 / 21:定位管理后台入口 / 28:Shodan：设备搜索引擎 / 37:WHOIS：域名注册信息 / 39:子域名枚举：发现隐藏资产
+
+p03 主动扫描技术 | 第2章 | 03-主动扫描技术
+   17:端口状态：Open / Closed / Filtered / 18:TCP 扫描类型对比 / 20:隐蔽扫描：FIN/NULL/Xmas / 23:操作系统指纹识别 / 27:漏洞扫描器架构 / 36:CVSS 评分：0–10 分五级
+
+p04 口令安全 | 第3章 | 04-口令安全
+   13:加盐（Salt）哈希：防彩虹表 / 15:Windows SAM：口令哈希数据库 / 18:/etc/shadow：Linux 口令哈希 / 22:暴力破解时间复杂度 / 30:撞库攻击：一码多用 / 44:双因素认证（2FA/MFA）
+
+p05 Web安全（上）：SQL注入 | 第4章 | 05-Web安全（上）：SQL注入
+   11:SQL 注入定义：数据与代码混淆 / 15:SQL 注入三条件 / 18:字符型注入：闭合 + 构造 + 注释 / 21:联合查询注入三步法 / 23:information_schema：数据库地图 / 34:联合/报错/布尔/时间四类对比 / 40:参数化查询：根治 SQL 注入 / 42:纵深防御：输入校验、最小权限、WAF
+
+p06 Web安全（中）：XSS与CSRF | 第4章 | 06-Web安全（中）：XSS与CSRF
+   10:XSS 根本原因：输入未编码直接输出 / 14:经典 XSS Payload / 15:XSS 危害全景 / 23:反射型 / 存储型 / DOM 型对比 / 29:CSP：内容安全策略 / 31:HttpOnly Cookie / 34:CSRF 定义 / 42:CSRF 防御：Token / 45:XSS vs CSRF 对比
+
+p07 Web安全（下）：文件上传与WebShell | 第4章 | 07-Web安全（下）：文件上传与WebShell
+   9:文件上传漏洞定义 / 17:前端 JS 校验绕过 / 31:WebShell 定义与功能 / 40:防御：白名单扩展名 / 43:防御：上传目录禁执行
+
+p08 软件安全（上）：栈溢出原理与GDB调试 | 第5章 | 08-软件安全（上）：栈溢出原理与gdb调试
+   18:进程内存空间布局 / 21:栈帧：EBP/ESP/EIP / 25:函数调用过程中的栈帧变化 / 27:栈溢出：改变返回地址 / 36:cyclic pattern 定位偏移 / 41:GDB 调试完整流程
+
+p09 软件安全（中）：Shellcode与偏移量计算 | 第5章 | 09-软件安全（中）：Shellcode与偏移量计算
+   9:Shellcode 定义 / 11:Linux 32 位系统调用约定 / 14:execve('/bin/sh') 汇编 / 17:坏字符：\x00、\x0a、\x0d / 25:GDB 定位精确偏移 / 32:Exploit 基本结构 / 33:JMP ESP 跳板
+
+p10 软件安全（下）：ASLR/DEP与ret2libc | 第5章 | 10-软件安全（下）：ASLR-DEP与ret2libc
+   9:DEP/NX：强制 W^X / 13:ret2libc：借刀杀人 / 14:32 位 ret2libc 栈布局 / 15:GDB 定位 system / exit / /bin/sh / 22:Linux ASLR 强度级别 / 28:ASLR 泄露与计算 / 32:Stack Canary 生成与检查 / 38:checksec 查看保护状态 / 45:安全机制对比表
+
+p11 操作系统渗透与提权（上）：Metasploit与永恒之蓝 | 第6章 | 11-操作系统渗透与提权（上）：Metasploit与永恒之蓝
+   11:Metasploit 核心组件 / 19:Metasploit 攻击流程 / 24:MS17-010：SMBv1 缓冲区溢出 / 32:永恒之蓝防御措施
+
+p12 Linux 提权与后渗透 | 第6章 | 12-Linux提权与后渗透
+   10:Linux 权限模型：UID/SUID / 13:sudo -l：sudo 权限检查 / 23:SUID 提权原理 / 28:Docker 组提权 / 30:MySQL UDF 提权 / 31:Linux 提权思路决策树 / 38:SSH 公钥写入 / 权限维持 / 41:最小权限原则
+
+p13 网络嗅探与欺骗（上）：嗅探原理与TCP劫持 | 第7章 | 13-网络嗅探与欺骗（上）：嗅探原理与TCP劫持
+   12:网卡混杂模式 / 21:ARP 欺骗原理 / 30:TCP 三次握手 / 31:TCP 的 SEQ 与 ACK / 33:TCP 会话劫持流程 / 34:Scapy 构造 TCP 注入包 / 35:TCP RST 重置攻击 / 37:TCP 欺骗防御方法
+
+p14 网络嗅探与欺骗（下）：DNS欺骗与防御 | 第7章 | 14-网络嗅探与欺骗（下）：DNS欺骗与防御
+   10:DNS 域名层次结构 / 11:递归查询 vs 迭代查询 / 13:DNS 资源记录（RR） / 14:DNS 缓存与 TTL / 22:DNS 缓存投毒 / Kaminsky / 23:Kaminsky 攻击原理 / 38:DNSSEC 工作原理 / 40:DoH / DoT：加密 DNS 传输 / 42:保护本地 DNS 缓存
+
+p15 CTF 靶场智能体实战课 | 扩展 | 15-CTF靶场智能体实战课-1209
+   

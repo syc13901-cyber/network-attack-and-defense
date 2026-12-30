@@ -1,0 +1,6 @@
+R1_env 08:14:19
+R2_tpl 08:14:57
+R3_run 08:15:34
+-rw-r--r-- 1 seed seed 121345 Dec  7 08:14 /tmp/shots/R1_env.png
+-rw-r--r-- 1 seed seed 139316 Dec  7 08:14 /tmp/shots/R2_tpl.png
+-rw-r--r-- 1 seed seed 172173 Dec  7 08:15 /tmp/shots/R3_run.png

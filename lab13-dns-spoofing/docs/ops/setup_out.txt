@@ -1,0 +1,39 @@
+=== tree
+.
+./code
+./local
+./local/image_attacker_ns
+./local/image_local_dns_server
+./local/image_user
+./local/volumes
+./remote
+./remote/Files
+./remote/image_attacker_ns
+./remote/image_local_dns_server
+./remote/image_user
+./remote/volumes
+=== local/volumes
+display_dns.py
+dns_sniff_spoof.py
+gen_dns_request.py
+gen_dns_response.py
+set_iface.sh
+spoof_dns_task1.py
+spoof_dns_task2.py
+spoof_dns_task3.py
+spoof_dns_task4.py
+spoof_dns_task5.py
+=== remote/volumes
+attack.c
+display_dns.py
+gen_dns_request.py
+gen_dns_response.py
+spoof_dns_task1.py
+spoof_dns_task2.py
+spoof_dns_task3.py
+spoof_dns_task4.py
+spoof_dns_task5.py
+=== compose files
+-rw-r--r-- 1 seed seed 2390 Dec  4  2020 local/docker-compose.yml
+-rw-r--r-- 1 seed seed 1220 Dec  4  2020 remote/docker-compose.yml
+=== OK

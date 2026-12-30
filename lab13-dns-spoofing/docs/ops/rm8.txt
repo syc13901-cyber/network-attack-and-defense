@@ -1,0 +1,10 @@
+current IFACE=br-91c1b7005d93
+IFACE   = "br-91c1b7005d93"   # 10.9.0.0/24 网桥接口名（用 ip -br addr 查）
+hera.ns.cloudflare.com.
+elliott.ns.cloudflare.com.
+--- trigger random name
+--- trigger www
+1.2.3.4
+--- attacker hits
+0
+=== DONE

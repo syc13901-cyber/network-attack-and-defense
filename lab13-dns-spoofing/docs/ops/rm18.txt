@@ -1,0 +1,13 @@
+=== ???? rp_filter ? iptables
+net.ipv4.conf.all.rp_filter = 2
+net.ipv4.conf.eth0.rp_filter = 2
+OCI runtime exec failed: exec failed: unable to start container process: exec: "iptables": executable file not found in $PATH: unknown
+=== ?? rp_filter
+sysctl: setting key "net.ipv4.conf.all.rp_filter": Read-only file system
+sysctl: setting key "net.ipv4.conf.eth0.rp_filter": Read-only file system
+sysctl: setting key "net.ipv4.conf.default.rp_filter": Read-only file system
+t=10s hits=4
+--- ??
+1.2.3.5
+1.2.3.6
+=== DONE

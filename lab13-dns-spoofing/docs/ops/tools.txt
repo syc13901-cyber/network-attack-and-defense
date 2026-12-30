@@ -1,0 +1,18 @@
+DISPLAY test
+XDG_SESSION_TYPE=
+X0
+X1024
+X1025
+--- tools
+tmux               MISSING
+xdotool            MISSING
+gnome-terminal     /usr/bin/gnome-terminal
+xterm              MISSING
+scrot              MISSING
+import             MISSING
+gnome-screenshot   /usr/bin/gnome-screenshot
+wmctrl             MISSING
+--- session
+seed     :0           2026-12-07 01:34 (:0)
+--- xauth
+ls: cannot access '/home/seed/.Xauthority': No such file or directory

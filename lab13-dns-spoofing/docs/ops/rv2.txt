@@ -1,0 +1,10 @@
+IFACE=br-b764eb10e38c
+IFACE   = "br-b764eb10e38c"   # 10.9.0.0/24 网桥接口名（用 ip -br addr 查）
+sniff(iface=IFACE,
+hera.ns.cloudflare.com.
+elliott.ns.cloudflare.com.
+105 python3 /volumes/spoof_dns_task3.py
+--- trigger
+1.2.3.4
+--- cache
+=== DONE

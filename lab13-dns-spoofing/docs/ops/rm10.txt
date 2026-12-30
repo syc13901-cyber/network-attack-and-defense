@@ -1,0 +1,19 @@
+waiting for sniffer to be ready...
+137 python3 -u /volumes/spoof_referral.py br-91c1b7005d93
+--- ab1cd
+1.2.3.6
+--- ef2gh
+1.2.3.6
+--- ij3kl
+1.2.3.6
+--- mn4op
+1.2.3.6
+--- attacker hits
+4
+68:ns.attacker32.com.	615594	\-AAAA	;-$NXRRSET
+69:; attacker32.com. SOA ns.attacker32.com. admin.attacker32.com. 2008111001 28800 7200 2419200 86400
+73:example.com.		863994	NS	ns.attacker32.com.
+222:; ns.attacker32.com [v4 TTL 1794] [v6 TTL 10794] [v4 success] [v6 nxrrset]
+--- mail.example.com
+1.2.3.6
+=== DONE

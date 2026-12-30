@@ -1,0 +1,25 @@
+=== 1. 直接问 Cloudflare NS（CNAME 的最后一跳）
+;; communications error to 108.162.198.250#53: timed out
+104.20.23.154
+172.66.147.243
+=== 2. 完整递归链（模拟 BIND 冷缓存）
+.			5	IN	NS	f.root-servers.net.
+.			5	IN	NS	e.root-servers.net.
+.			5	IN	NS	j.root-servers.net.
+.			5	IN	NS	l.root-servers.net.
+.			5	IN	NS	g.root-servers.net.
+.			5	IN	NS	h.root-servers.net.
+.			5	IN	NS	i.root-servers.net.
+.			5	IN	NS	c.root-servers.net.
+.			5	IN	NS	b.root-servers.net.
+.			5	IN	NS	a.root-servers.net.
+.			5	IN	NS	d.root-servers.net.
+www.example.com.	1	IN	A	198.18.1.79
+=== 3. 各跳耗时
+198.41.0.4         7 ms
+192.5.6.30         207 ms
+199.43.133.53      231 ms
+108.162.198.250    75 ms
+=== 4. 现在的本机解析（仍是 TUN，仅作对照）
+198.18.1.79
+=== DONE

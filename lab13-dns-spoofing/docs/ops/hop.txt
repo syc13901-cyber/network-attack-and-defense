@@ -1,0 +1,22 @@
+=== DNS ?????? resolv
+default via 10.9.0.11 dev eth0 
+10.9.0.0/24 dev eth0 proto kernel scope link src 10.9.0.53 
+search localdomain
+nameserver 127.0.0.11
+options ndots:0
+=== DNS ?? -> ????
+m.root-servers.net.
+b.root-servers.net.
+a.root-servers.net.
+=== DNS ?? -> example.com ??
+www.example.com.cdn.cloudflare.net.
+=== DNS ?? -> ???
+h.gtld-servers.net.
+i.gtld-servers.net.
+=== ??????????
+lo               UNKNOWN        127.0.0.1/8 
+eth1@if15        UP             10.9.0.11/24 
+eth0@if17        UP             10.8.0.11/24 
+1
+=== ???? -> ?? DNS ???
+cat: '/etc/resolv.conf'$'\r': No such file or directory

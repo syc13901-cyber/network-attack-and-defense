@@ -1,0 +1,15 @@
+shot 01_env done 07:35:27
+shot 02_baseline done 07:35:50
+shot 03_task1 done 07:36:15
+shot 04_task2 done 07:36:37
+shot 05_task3 done 07:37:00
+shot 06_task4 done 07:37:23
+shot 07_task5 done 07:37:48
+total 1132
+-rw-r--r-- 1 seed seed 138312 Dec  7 07:35 01_env.png
+-rw-r--r-- 1 seed seed 188754 Dec  7 07:35 02_baseline.png
+-rw-r--r-- 1 seed seed 161513 Dec  7 07:36 03_task1.png
+-rw-r--r-- 1 seed seed 166172 Dec  7 07:36 04_task2.png
+-rw-r--r-- 1 seed seed 156051 Dec  7 07:36 05_task3.png
+-rw-r--r-- 1 seed seed 156448 Dec  7 07:37 06_task4.png
+-rw-r--r-- 1 seed seed 174210 Dec  7 07:37 07_task5.png

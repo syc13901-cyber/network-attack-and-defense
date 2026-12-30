@@ -1,0 +1,19 @@
+=== 0. 攻击容器里有 scapy 吗
+scapy 2.4.4
+=== 1. 网桥接口名
+IFACE=br-22e3ec7b3c3c
+IFACE   = "br-22e3ec7b3c3c"   # 10.9.0.0/24 网桥接口名（用 ip -br addr 查）
+sniff(iface=IFACE,
+=== 2. 清缓存
+=== 3. 在攻击容器里启动 Task2 投毒脚本（后台）
+16 python3 /volumes/spoof_dns_task2.py
+=== 4. 用户触发查询
+1.2.3.4
+=== 5. 检查 DNS 缓存里有没有 1.2.3.4
+96-; authanswer
+97:www.example.com.	863999	A	1.2.3.4
+98-; glue
+=== 6. 停掉攻击
+=== 7. 再查一次（应该从缓存答 1.2.3.4）
+1.2.3.4
+=== DONE

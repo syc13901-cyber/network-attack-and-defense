@@ -1,0 +1,31 @@
+=== 0. 同步最新代码到两个 volumes
+-rw-r--r-- 1 seed seed 6762 Dec  7 06:33 /home/seed/lab13/remote/volumes/attack.c
+=== 1. 停本地实验，起远程实验
+Error: No such container: ps
+attacker-ns-10.9.0.153  Up 8 seconds
+user-10.9.0.5  Up 8 seconds
+local-dns-server-10.9.0.53  Up 9 seconds
+seed-attacker  Up 11 seconds
+=== 2. 暖缓存（让 example.com 的委派进缓存）
+172.66.147.243
+104.20.23.154
+=== 3. 生成模板并编译
+gen/build exit=0
+-rwxr-xr-x 1 seed seed 17672 Dec  7 06:34 attack
+-rw-r--r-- 1 seed seed    63 Dec  7 06:34 ip_req.bin
+-rw-r--r-- 1 seed seed   138 Dec  7 06:34 ip_resp.bin
+         |  rdata     = 'ns.attacker32.com'
+        ar        = None
+
+=== 4. 启动攻击（后台，工作目录 /volumes）
+14 ./attack
+=== 5. 每 3 秒查一次缓存，最多 30 次
+HIT=0
+=== 6. 缓存里的证据
+=== 7. 停攻击，验证结果
+--- dig www.example.com（本地 DNS）
+172.66.147.243
+104.20.23.154
+--- dig @ns.attacker32.com www.example.com（直接问攻击者）
+1.2.3.5
+=== DONE

@@ -1,0 +1,26 @@
+patched L2
+attack.c: In function ‘init_packet_socket’:
+attack.c:175:49: warning: missing terminating " character
+  175 |     if (sll.sll_ifindex == 0) { fprintf(stderr, "bad iface %s
+      |                                                 ^
+attack.c:175:49: error: missing terminating " character
+  175 |     if (sll.sll_ifindex == 0) { fprintf(stderr, "bad iface %s
+      |                                                 ^~~~~~~~~~~~~
+attack.c:176:1: warning: missing terminating " character
+  176 | ", ifname); exit(1); }
+      | ^
+attack.c:176:1: error: missing terminating " character
+  176 | ", ifname); exit(1); }
+      | ^~~~~~~~~~~~~~~~~~~~~~
+attack.c:177:5: error: expected expression before ‘if’
+  177 |     if (bind(g_pkt, (struct sockaddr *)&sll, sizeof(sll)) < 0) { perror("bind"); exit(1); }
+      |     ^~
+attack.c:178:64: error: expected ‘;’ before ‘}’ token
+  178 |     printf("[*] L2 injection on %s\n", ifname); fflush(stdout);
+      |                                                                ^
+      |                                                                ;
+  179 | }
+      | ~                                                               
+attack.c:209:1: error: expected declaration or statement at end of input
+  209 | }
+      | ^

@@ -1,0 +1,55 @@
+Router uses an image, skipping
+attacker uses an image, skipping
+Building local-server
+Step 1/4 : FROM handsonsecurity/seed-server:bind
+ ---> bbf95098dacf
+Step 2/4 : COPY named.conf           /etc/bind/
+ ---> c5ad47c93cdb
+Step 3/4 : COPY named.conf.options   /etc/bind/
+ ---> b9ffae50b607
+Step 4/4 : CMD service named start && tail -f /dev/null
+ ---> Running in 244bd699073c
+Removing intermediate container 244bd699073c
+ ---> 07aa8c689493
+
+Successfully built 07aa8c689493
+Successfully tagged seed-local-dns-server:latest
+Building user
+Step 1/5 : FROM handsonsecurity/seed-ubuntu:large
+ ---> cecb04fbf1dd
+Step 2/5 : COPY resolv.conf /etc/resolv.conf.override
+ ---> 44ce3fa3784d
+Step 3/5 : COPY start.sh /
+ ---> 056079e1df94
+Step 4/5 : RUN  chmod +x /start.sh
+ ---> Running in c059e23ad172
+Removing intermediate container c059e23ad172
+ ---> fd29f1810d10
+Step 5/5 : CMD [ "/start.sh"]
+ ---> Running in e71d391f9e65
+Removing intermediate container e71d391f9e65
+ ---> f5158a5b7ac6
+
+Successfully built f5158a5b7ac6
+Successfully tagged seed-user:latest
+Building attacker-ns
+Step 1/3 : FROM handsonsecurity/seed-server:bind
+ ---> bbf95098dacf
+Step 2/3 : COPY named.conf  zone_attacker32.com  zone_example.com  /etc/bind/
+ ---> afdb78f87ab0
+Step 3/3 : CMD service named start && tail -f /dev/null
+ ---> Running in 5d3faf393d59
+Removing intermediate container 5d3faf393d59
+ ---> c56b43674f2f
+
+Successfully built c56b43674f2f
+Successfully tagged seed-attacker-ns:latest
+BUILD_EXIT=0
+Creating network "net-10.9.0.0" with the default driver
+Creating network "net-10.8.0.0" with the default driver
+Creating local-dns-server-10.9.0.53 ... 
+Creating seed-attacker              ... 
+Creating user-10.9.0.5              ... 
+Creating attacker-ns-10.9.0.153     ... 
+Creating seed-router                ... 
+[4A[2KCreating seed-attacker              ... [32mdone[0m[4B[5A[2KCreating local-dns-server-10.9.0.53 ... [32mdone[0m[5B[3A[2KCreating user-10.9.0.5              ... [32mdone[0m[3B[2A[2KCreating attacker-ns-10.9.0.153     ... [32mdone[0m[2B[1A[2KCreating seed-router                ... [32mdone[0m[1BUP_EXIT=0

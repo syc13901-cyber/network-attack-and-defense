@@ -1,0 +1,8 @@
+IFACE=br-91c1b7005d93
+hera.ns.cloudflare.com.
+elliott.ns.cloudflare.com.
+--- trigger random name
+--- attacker hits
+0
+--- ?????????????????
+=== DONE

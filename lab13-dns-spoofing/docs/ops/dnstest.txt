@@ -1,0 +1,14 @@
+=== 1. dig www.example.com???? DNS?
+198.18.1.79
+=== 2. dig ns.attacker32.com?????
+10.9.0.153
+=== 3. dig @ns.attacker32.com www.example.com????????
+1.2.3.5
+=== 4. ???????? IP ? CNAME?
+;; ANSWER SECTION:
+www.example.com.	1	IN	A	198.18.1.79
+
+=== 5. ??
+;; Query time: 4 msec
+=== 6. ????
+/tmp/dns_test.sh: line 15: 1: ambiguous redirect

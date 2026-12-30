@@ -1,0 +1,17 @@
+ok
+t=10s  attacker-hits=0
+t=20s  attacker-hits=0
+t=30s  attacker-hits=0
+t=40s  attacker-hits=0
+t=50s  attacker-hits=0
+t=60s  attacker-hits=0
+t=70s  attacker-hits=0
+t=80s  attacker-hits=0
+t=90s  attacker-hits=0
+t=100s  attacker-hits=0
+t=110s  attacker-hits=0
+t=120s  attacker-hits=0
+--- ????
+172.66.147.243
+104.20.23.154
+=== DONE

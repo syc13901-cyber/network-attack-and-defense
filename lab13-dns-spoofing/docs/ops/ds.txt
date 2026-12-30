@@ -1,0 +1,30 @@
+=== 1. 不同源地址到 10.9.0.53 的路由选择
+--- from 172.64.32.162
+RTNETLINK answers: Network is unreachable
+--- from 173.245.58.162
+RTNETLINK answers: Network is unreachable
+=== 2. 策略路由表
+0:	from all lookup local
+32766:	from all lookup main
+32767:	from all lookup default
+=== 3. 发一个 src=172.64.32.162 的包，看抓不抓得到
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "/usr/local/lib/python3.8/dist-packages/scapy/sendrecv.py", line 345, in send
+    socket = socket or conf.L3socket(*args, **kargs)
+  File "/usr/local/lib/python3.8/dist-packages/scapy/arch/linux.py", line 398, in __init__
+    self.ins = socket.socket(socket.AF_PACKET, socket.SOCK_RAW, socket.htons(type))  # noqa: E501
+  File "/usr/lib/python3.8/socket.py", line 231, in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+PermissionError: [Errno 1] Operation not permitted
+reading from file /tmp/cap3.pcap, link-type EN10MB (Ethernet)
+11:37:34.548025 IP 172.64.35.228.53 > 10.9.0.53.33333: 23422*- 1/1/0 A 1.1.1.1 (110)
+11:37:34.548039 IP 173.245.58.162.53 > 10.9.0.53.33333: 23423*- 1/1/0 A 1.1.1.1 (110)
+11:37:34.548051 IP 108.162.192.162.53 > 10.9.0.53.33333: 23423*- 1/1/0 A 1.1.1.1 (110)
+11:37:34.548063 IP 172.64.32.162.49 > 10.9.0.53.33333: UDP, length 110
+11:37:34.548074 IP 108.162.195.228.53 > 10.9.0.53.33333: 23423*- 1/1/0 A 1.1.1.1 (110)
+11:37:34.548086 IP 162.159.44.228.53 > 10.9.0.53.33333: 23423*- 1/1/0 A 1.1.1.1 (110)
+11:37:34.548097 IP 172.64.35.228.53 > 10.9.0.53.33333: 23423*- 1/1/0 A 1.1.1.1 (110)
+11:37:34.548109 IP 173.245.58.162.53 > 10.9.0.53.33333: 23424*- 1/1/0 A 1.1.1.1 (110)
+11:37:34.548120 IP 108.162.192.162.53 > 10.9.0.53.33333: 23424*- 1/1/0 A 1.1.1.1 (110)
+=== DONE

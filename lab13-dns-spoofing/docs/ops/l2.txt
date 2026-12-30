@@ -1,0 +1,6 @@
+IFACE=br-91c1b7005d93
+--- hits
+0
+84:example.com.		691190	NS	hera.ns.cloudflare.com.
+104:; qwert.example.com. RRSIG NSEC ...
+=== DONE

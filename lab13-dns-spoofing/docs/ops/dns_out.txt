@@ -1,0 +1,25 @@
+=== 1. VM 自身解析器（走 vmnat，仍可能是 fake-ip，不影响实验）
+198.18.1.79
+=== 2. 直接问 example.com 权威服务器（这条才是实验真正的路径）
+www.example.com.cdn.cloudflare.net.
+--- 完整应答头
+
+; <<>> DiG 9.18.30-0ubuntu0.20.04.2-Ubuntu <<>> @199.43.133.53 www.example.com
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 30627
+;; flags: qr aa rd; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;www.example.com.		IN	A
+
+=== 3. 根服务器查询（BIND 冷缓存时的第一跳）
+=== 4. TCP 方式
+www.example.com.cdn.cloudflare.net.
+=== 5. 耗时对比（真实往返应该是几十毫秒）
+;; Query time: 267 msec
+=== DONE

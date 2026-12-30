@@ -1,0 +1,13 @@
+=== ???BIND ???? 3 ?
+13:09:47.624966 IP 10.9.0.53.33333 > 108.162.195.228.53: 37986% [1au] A? dpmyy.example.com. (58)
+=== ?????? DNS ???? 3 ?
+13:09:47.624741 IP 173.245.58.162.53 > 10.9.0.53.33333: 0- 0/1/0 (77)
+13:09:47.624751 IP 108.162.192.162.53 > 10.9.0.53.33333: 0- 0/1/0 (77)
+13:09:47.624759 IP 172.64.32.162.53 > 10.9.0.53.33333: 0- 0/1/0 (77)
+grep: write error: Broken pipe
+=== ???? DNS ??-vv ? id/qname?
+    173.245.58.162.53 > 10.9.0.53.33333: [no cksum] 0- q: A? dpmyy.example.com. 0/1/0 ns: example.com. NS ns.attacker32.com. (77)
+    108.162.192.162.53 > 10.9.0.53.33333: [no cksum] 0- q: A? dpmyy.example.com. 0/1/0 ns: example.com. NS ns.attacker32.com. (77)
+    172.64.32.162.53 > 10.9.0.53.33333: [no cksum] 0- q: A? dpmyy.example.com. 0/1/0 ns: example.com. NS ns.attacker32.com. (77)
+grep: write error: Broken pipe
+=== DONE

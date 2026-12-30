@@ -1,0 +1,28 @@
+=== Task1：直接骗用户机
+--- dig（应 1.2.3.4，flags 有 aa、无 ra，0ms）
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+--
+;www.example.com.		IN	A
+
+;; ANSWER SECTION:
+www.example.com.	259200	IN	A	1.2.3.4
+
+;; Query time: 56 msec
+;; SERVER: 10.9.0.53#53(10.9.0.53)
+--- 缓存应为空（Task1 不投毒）
+0
+
+=== Task4：example.com + google.com 两条 NS
+1.2.3.4
+--- attacker32 命中数
+1
+--- google 命中数（应为 0）
+0
+
+=== TTL 实测（重新投毒后看完整应答）
+;; ANSWER SECTION:
+www.example.com.	259200	IN	A	1.2.3.4
+
+;; Query time: 0 msec
+=== DONE

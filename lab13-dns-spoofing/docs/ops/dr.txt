@@ -1,0 +1,13 @@
+=== A. 有 /32 路由时
+reading from file /tmp/capA.pcap, link-type EN10MB (Ethernet)
+11:39:11.572466 IP 172.64.32.162.49 > 10.9.0.53.33333: UDP, length 110
+11:39:11.572535 IP 172.64.32.162.49 > 10.9.0.53.33333: UDP, length 110
+=== B. 删掉路由后
+RTNETLINK answers: No such process
+(已删除)
+reading from file /tmp/capB.pcap, link-type EN10MB (Ethernet)
+11:39:16.524461 IP 172.64.32.162.49 > 10.9.0.53.33333: UDP, length 110
+11:39:16.524536 IP 172.64.32.162.49 > 10.9.0.53.33333: UDP, length 110
+=== C. 恢复路由
+Error: Nexthop has invalid gateway.
+=== DONE

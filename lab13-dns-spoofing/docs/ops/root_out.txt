@@ -1,0 +1,30 @@
+--- dig @198.41.0.4 . NS (time=5 tries=2)
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 52974
+;; ANSWER SECTION:
+;; Query time: 7 msec
+rc=0
+--- dig @192.5.5.241 . NS (time=5 tries=2)
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28981
+;; ANSWER SECTION:
+;; Query time: 35 msec
+rc=0
+--- dig @192.5.6.30 com. NS (time=5 tries=2)
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 9130
+;; ANSWER SECTION:
+;; Query time: 207 msec
+rc=0
+--- dig @199.43.133.53 example.com. NS (time=5 tries=2)
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 25297
+;; ANSWER SECTION:
+;; Query time: 259 msec
+rc=0
+=== 对比：能通的那个（example.com 权威）
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 636
+;; flags: qr aa rd; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+;; WARNING: recursion requested but not available
+--
+;; ANSWER SECTION:
+www.example.com.	300	IN	CNAME	www.example.com.cdn.cloudflare.net.
+
+;; Query time: 263 msec
+=== DONE

@@ -1,0 +1,10 @@
+===docker
+active
+Docker version 20.10.21, build 20.10.21-0ubuntu1~20.04.2
+===images
+REPOSITORY                    TAG       IMAGE ID       CREATED       SIZE
+handsonsecurity/seed-ubuntu   large     cecb04fbf1dd   6 years ago   264MB
+===compose
+docker-compose version 1.27.4, build 40524192
+===labdir
+ls: cannot access '/home/seed/lab13': No such file or directory

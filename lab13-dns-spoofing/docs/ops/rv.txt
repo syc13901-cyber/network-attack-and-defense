@@ -1,0 +1,13 @@
+=== 1. 确认接口名并写入脚本
+IFACE=br-b764eb10e38c
+IFACE   = "br-xxxxxxxxxxxx"   # 10.9.0.0/24 网桥接口名（用 ip -br addr 查）
+sniff(iface=IFACE,
+=== 2. 暖缓存 + 清缓存
+hera.ns.cloudflare.com.
+elliott.ns.cloudflare.com.
+=== 3. 起 Scapy 投毒脚本
+=== 4. 触发
+104.20.23.154
+172.66.147.243
+=== 5. 缓存证据
+=== DONE

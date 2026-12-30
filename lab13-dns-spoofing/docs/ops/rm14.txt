@@ -1,0 +1,18 @@
+build ok
+=== ??? BIND ??????
+reading from file /tmp/q3.pcap, link-type EN10MB (Ethernet)
+13:08:15.962357 IP 10.9.0.53.33333 > 108.162.195.228.53: 41652% [1au] A? qluko.example.com. (58)
+13:08:15.980424 IP 10.9.0.53.33333 > 108.162.195.228.53: 3533% [1au] A? ifzcu.example.com. (58)
+13:08:15.996485 IP 10.9.0.53.33333 > 108.162.195.228.53: 5881% [1au] A? duagz.example.com. (58)
+=== ??? 60 ?
+t=10s hits=0
+t=20s hits=0
+t=30s hits=0
+t=40s hits=0
+t=50s hits=0
+t=60s hits=0
+--- ??
+172.66.147.243
+104.20.23.154
+1.2.3.5
+=== DONE

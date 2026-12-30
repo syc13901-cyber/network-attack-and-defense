@@ -1,0 +1,15 @@
+user-10.9.0.5
+seed-attacker
+attacker-ns-10.9.0.153
+seed-router
+local-dns-server-10.9.0.53
+=== baseline (warm cache)
+1.2.3.5
+=== which NS does BIND query?
+104.20.23.154
+172.66.147.243
+      1 link-type
+      1 198.97.190.53.53:
+      1 193.0.14.129.53:
+      1 192.52.178.30.53:
+      1 108.162.195.228.53:

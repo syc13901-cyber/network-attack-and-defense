@@ -1,0 +1,11 @@
+build ok
+160 timeout 30 ./attack br-91c1b7005d93
+167 ./attack br-91c1b7005d93
+--- attacker hits
+0
+84:example.com.		691176	NS	hera.ns.cloudflare.com.
+--- ??
+104.20.23.154
+172.66.147.243
+1.2.3.5
+=== DONE
